@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Design Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">✦ DesignStudio</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#templates">Templates</a>
+        <a href="#editor">Create Design</a>
+    </nav>
+    <button class="nav-btn" onclick="resetDesign()">New Design +</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">CREATIVE DESIGN PLATFORM</span>
+        <h1>Create. Design.<br><span>Inspire.</span></h1>
+        <p>Create beautiful social media posts with simple
+           and powerful design tools.</p>
+        <a href="#templates" class="primary-btn">Explore Templates →</a>
+    </div>
+
+    <div class="hero-art">
+        <div class="floating-card card-one">✦ Creative Ideas</div>
+        <div class="floating-card card-two">Your Brand, Your Style</div>
+        <div class="hero-circle">DESIGN<br>YOUR<br>STORY</div>
+    </div>
+</section>
+
+<section class="templates" id="templates">
+    <div class="section-heading">
+        <div>
+            <span class="tag">GET INSPIRED</span>
+            <h2>Explore Templates</h2>
+            <p>Choose a design to start creating.</p>
+        </div>
+    </div>
+
+    <div class="template-grid">
+        <div class="template-card">
+            <div class="sample fashion">
+                <span>NEW COLLECTION</span>
+                <h3>STYLE<br>YOUR<br>STORY</h3>
+                <small>Fashion Edition 2026</small>
+            </div>
+            <h3>Fashion Promotion</h3>
+            <button onclick="loadTemplate('fashion')">Use Template →</button>
+        </div>
+
+        <div class="template-card">
+            <div class="sample business">
+                <span>GROW YOUR BRAND</span>
+                <h3>MAKE<br>IT HAPPEN</h3>
+                <small>Dream Big. Start Today.</small>
+            </div>
+            <h3>Business Promotion</h3>
+            <button onclick="loadTemplate('business')">Use Template →</button>
+        </div>
+
+        <div class="template-card">
+            <div class="sample motivation">
+                <span>DAILY INSPIRATION</span>
+                <h3>DREAM<br>BIG.</h3>
+                <small>Believe in yourself.</small>
+            </div>
+            <h3>Motivational Post</h3>
+            <button onclick="loadTemplate('motivation')">Use Template →</button>
+        </div>
+
+        <div class="template-card">
+            <div class="sample event">
+                <span>SAVE THE DATE</span>
+                <h3>CREATIVE<br>FEST 2026</h3>
+                <small>Ideas meet innovation.</small>
+            </div>
+            <h3>Event Announcement</h3>
+            <button onclick="loadTemplate('event')">Use Template →</button>
+        </div>
+    </div>
+</section>
+
+<section class="editor-section" id="editor">
+    <div class="editor-heading">
+        <span class="tag">DESIGN WORKSPACE</span>
+        <h2>Create Your Own Post</h2>
+        <p>Customize your design and download it.</p>
+    </div>
+
+    <div class="editor-layout">
+
+        <aside class="tools-panel">
+            <h3>Design Settings</h3>
+
+            <label>Post Heading</label>
+            <input type="text" id="headingInput"
+                   value="CREATE YOUR STORY">
+
+            <label>Description</label>
+            <textarea id="descriptionInput">Make every moment creative.</textarea>
+
+            <label>Text Color</label>
+            <input type="color" id="textColor" value="#ffffff">
+
+            <label>Background Color</label>
+            <input type="color" id="bgColor" value="#7657f6">
+
+            <label>Font Style</label>
+            <select id="fontStyle">
+                <option value="Arial">Arial</option>
+                <option value="Georgia">Georgia</option>
+                <option value="Verdana">Verdana</option>
+                <option value="Trebuchet MS">Trebuchet MS</option>
+            </select>
+
+            <label>Upload Image</label>
+            <input type="file" id="imageUpload" accept="image/*">
+
+            <button class="reset-btn" onclick="resetDesign()">
+                Reset Design
+            </button>
+        </aside>
+
+        <div class="preview-area">
+            <div class="preview-top">
+                <span>Live Preview</span>
+                <span>Instagram Post • 1:1</span>
+            </div>
+
+            <div class="design-canvas" id="designCanvas">
+                <img id="uploadedImage" alt="">
+                <div class="canvas-content">
+                    <span class="canvas-label">✦ DESIGN STUDIO</span>
+                    <h1 id="previewHeading">CREATE YOUR STORY</h1>
+                    <p id="previewDescription">
+                        Make every moment creative.
+                    </p>
+                    <span class="canvas-footer">@yourbrand</span>
+                </div>
+            </div>
+
+            <button class="download-btn" onclick="downloadPost()">
+                ↓ Download Post as PNG
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <h2>✦ DesignStudio</h2>
+    <p>Creativity has no limits. Design your own story.</p>
+    <p>© 2026 DesignStudio | Social Media Design Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
